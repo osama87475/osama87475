@@ -97,7 +97,6 @@ Small projects focused on strengthening programming fundamentals and problem-sol
 - Advanced React.js
 - Backend Development
 - Database Design
-- Full-Stack Development
 - Software Architecture
 
 ---
