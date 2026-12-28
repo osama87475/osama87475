@@ -1,25 +1,119 @@
-<img src='https://x.tw93.fun/images/hi.gif' alt='Hi' width="20"/> Hey World! I'm **Tw93**, a Product Engineer building easy-to-use tools to simplify life. **Creator of Kaku | Waza | Kami | Mole | Pake | MiaoYan** with Rust, Swift, Shell & TypeScript. <!-- github_stats starts -->14,266 followers, 194,876 stars, 20,352 forks<!-- github_stats ends --> across code projects.
+\<img src="[https://x.tw93.fun/images/hi.gif](https://x.tw93.fun/images/hi.gif)" alt="Hi" width="20"/> Hey World! I'm **Osama Mohamed**, a Software Developer passionate about building practical applications and solving real-world problems.
 
-My apps: [Mole](https://mole.fit) keeps your Mac and PC clean, [Yado](https://yado.house) manages your iPhone from a Mac, [Clam](https://clam.day) runs your coding agents on Mac and phone, [Pake](https://pake.run) turns websites into desktop apps, [MiaoYan](https://miaoyan.app) is a lightweight Markdown notebook, and [Kaku](https://kaku.fun) is an AI-friendly terminal.
+**Frontend Developer | React.js | C++ | Python | Engineering & Technology**
 
-<table width="1200px" cellspacing="0" cellpadding="0">
-<tr>
-<td width="600px" valign="top">
+I enjoy creating web applications, exploring software engineering, and combining programming with hardware and intelligent systems.
 
-**Latest Releases**
+My projects include **Benha_one**, a university student platform; **SmartRoute**, an intelligent traffic management system using computer vision; and a **Restaurant Management System** designed for real-world business operations.
 
-<!-- recent_releases starts -->
-• [Mole V0.12.0-linux Rooted](https://github.com/tw93/Mole/releases/tag/V0.12.0-linux) - 2026-12-27<br>• [Kaku V0.35.0 Focus](https://github.com/tw93/Kaku/releases/tag/V0.35.0) - 2026-12-26<br>• [Kami V1.22.0 Quiet Surface](https://github.com/tw93/Kami/releases/tag/V1.22.0) - 2026-12-25<br>• [MiaoYan V4.18.0 Nergigante](https://github.com/tw93/MiaoYan/releases/tag/V4.18.0) - 2026-12-25<br>• [Waza V3.45.0 Lean](https://github.com/tw93/Waza/releases/tag/v3.45.0) - 2026-12-25<br>• [Pake V3.23.0 Trim](https://github.com/tw93/Pake/releases/tag/V3.23.0) - 2026-12-20
-<!-- recent_releases ends -->
-</td>
-<td width="600px" valign="top">
+---
 
-**Recent Posts**
+\<table width="100%" cellspacing="0" cellpadding="10">
+\<tr>
+\<td width="50%" valign="top">
 
-<!-- blog starts -->
-• [32 Best Restaurants...aten at in Hangzhou](https://tw93.fun/en/2026-12-14/hangzhou-food.html) - 2026-12-14<br>• [36 Good Things I Bought in 2026](https://tw93.fun/en/2026-12-04/goods.html) - 2026-12-04<br>• [The Mac Apps I Use Every Day in 2026](https://tw93.fun/en/2026-11-23/mac-apps.html) - 2026-11-23<br>• [295. Food of the Year](https://weekly.tw93.fun/en/posts/295/) - 2026-12-21<br>• [294. Little Bicycle](https://weekly.tw93.fun/en/posts/294/) - 2026-12-14<br>• [293. Xixi Dawn Redwoods](https://weekly.tw93.fun/en/posts/293/) - 2026-12-07
-<!-- blog ends -->
-</td>
-</tr>
-</table>
+**🚀 Featured Projects**
 
+[**Benha_one**](https://github.com/osama87475)
+
+A university student platform built to simplify academic life.
+
+- Student dashboard
+- Class schedule management
+- Courses and exams
+- Notes management
+
+**Tech:** React.js, Vite, Supabase, JavaScript, CSS.
+
+---
+
+**SmartRoute – Intelligent Traffic System**
+
+An intelligent traffic management project using computer vision and embedded systems.
+
+- Vehicle detection and counting
+- Ambulance recognition
+- Smart traffic light control
+- Emergency green corridor
+
+**Tech:** Python, YOLO, ESP32, Arduino, Computer Vision.
+
+\</td> \<td width="50%" valign="top">
+
+**💻 Other Projects**
+
+**Restaurant Management System**
+
+A restaurant management solution designed to support daily operations through a local network.
+
+- Owner dashboard
+- Cashier POS
+- Products and categories management
+- Sales and invoices
+- User roles and authentication
+
+**Tech:** React.js, Node.js, Express.js, PostgreSQL, Prisma.
+
+---
+
+**C++ Programming Projects**
+
+Small projects focused on strengthening programming fundamentals and problem-solving skills.
+
+**Concepts:** C++, Arrays, Loops, Functions, Conditions, Algorithms.
+
+\</td> \</tr> \</table>
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+\<img src="[https://skillicons.dev/icons?i=cpp,js,python,html,css](https://skillicons.dev/icons?i=cpp,js,python,html,css)" />
+
+**Frameworks & Libraries**
+
+\<img src="[https://skillicons.dev/icons?i=react,vite,nodejs,express](https://skillicons.dev/icons?i=react,vite,nodejs,express)" />
+
+**Databases & Tools**
+
+\<img src="[https://skillicons.dev/icons?i=supabase,postgres,git,github,vscode,arduino](https://skillicons.dev/icons?i=supabase,postgres,git,github,vscode,arduino)" />
+
+---
+
+## 🧠 Soft Skills
+
+- Problem Solving
+- Critical Thinking
+- Teamwork & Communication
+- Time Management
+- Continuous Learning
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced React.js
+- Backend Development
+- Database Design
+- Full-Stack Development
+- Software Architecture
+
+---
+
+## 📊 GitHub Stats
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=osama87475&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=osama87475\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=osama87475&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=osama87475\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
+
+---
+
+## 📫 Let's Connect
+
+- **GitHub:** [@osama87475](https://github.com/osama87475)
+
+---
+
+\<p align="center">
+&#x20; \<i>"Building, learning, and improving one project at a time."\</i>
+\</p>
